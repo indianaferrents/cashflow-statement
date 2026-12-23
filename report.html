@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Отчёт о движении денежных средств — прямой и косвенный метод</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+       max-width: 1120px; margin: 40px auto; padding: 0 24px;
+       color: #1f2328; line-height: 1.5; background: #fff; }
+h1 { font-size: 26px; margin: 0 0 6px; }
+.subtitle { color: #57606a; font-size: 14px; margin-bottom: 28px; }
+h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px;
+     border-bottom: 2px solid #d0d7de; }
+h3 { font-size: 16px; margin: 24px 0 8px; }
+table { width: 100%; border-collapse: collapse; margin: 14px 0 20px;
+        font-size: 14px; }
+th { background: #f6f8fa; text-align: left; padding: 10px 12px;
+     border-bottom: 2px solid #d0d7de; font-weight: 600; }
+td { padding: 9px 12px; border-bottom: 1px solid #eaeef2;
+     vertical-align: top; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums;
+                  white-space: nowrap; width: 150px; }
+td.item { font-weight: 500; }
+td.expl { color: #57606a; font-size: 13px; }
+tr.total td { font-weight: 700; background: #f6f8fa;
+              border-top: 2px solid #1f2328; }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 12px;
+         font-size: 12px; font-weight: 600; }
+.badge.ok   { background: #dafbe1; color: #1a7f37; }
+.badge.fail { background: #ffebe9; color: #cf222e; }
+.note { background: #fff8c5; padding: 12px 16px; border-left: 4px solid #d4a72c;
+        margin: 16px 0; font-size: 14px; border-radius: 4px; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+             gap: 12px; margin: 18px 0; }
+.kpi { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 8px;
+       padding: 14px 16px; }
+.kpi .label { font-size: 12px; color: #57606a; }
+.kpi .value { font-size: 21px; font-weight: 700; margin-top: 4px;
+              font-variant-numeric: tabular-nums; }
+.kpi.primary { background: #ddf4ff; border-color: #54aeff; }
+.kpi.positive { background: #dafbe1; border-color: #4ac26b; }
+.kpi.negative { background: #ffebe9; border-color: #ff8182; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #d0d7de;
+         color: #57606a; font-size: 12px; }
+@media print { body { margin: 0; max-width: none; } h2 { page-break-after: avoid; } }
+</style>
+</head>
+<body>
+
+<h1>Отчёт о движении денежных средств</h1>
+<div class="subtitle">
+  Демонстрационный расчёт: прямой и косвенный метод · период 2024 г. · валюта — тыс. ₽
+</div>
+
+<div class="card-grid">
+  <div class="kpi primary">
+    <div class="label">CFO (косвенный метод)</div>
+    <div class="value">1 320</div>
+  </div>
+  <div class="kpi primary">
+    <div class="label">CFO (прямой метод)</div>
+    <div class="value">1 320</div>
+  </div>
+  <div class="kpi negative">
+    <div class="label">CFI (инвестиции)</div>
+    <div class="value">−500</div>
+  </div>
+  <div class="kpi negative">
+    <div class="label">CFF (финансирование)</div>
+    <div class="value">−270</div>
+  </div>
+  <div class="kpi positive">
+    <div class="label">Чистое изменение денег</div>
+    <div class="value">550</div>
+  </div>
+  <div class="kpi">
+    <div class="label">Остаток на конец периода</div>
+    <div class="value">1 350</div>
+  </div>
+</div>
+
+<h2>1. Справочно: отчёт о прибылях и убытках (P&amp;L)</h2>
+<table>
+  <thead><tr><th>Показатель</th><th class="num">Сумма, тыс. ₽</th></tr></thead>
+  <tbody>
+    <tr><td class="item">Выручка</td><td class="num">12 000</td></tr>
+    <tr><td class="item">Себестоимость</td><td class="num">−7 200</td></tr>
+    <tr class="total"><td class="item">Валовая прибыль</td><td class="num">4 800</td></tr>
+    <tr><td class="item">Зарплаты</td><td class="num">−1 800</td></tr>
+    <tr><td class="item">Аренда</td><td class="num">−600</td></tr>
+    <tr><td class="item">Прочие операционные расходы</td><td class="num">−400</td></tr>
+    <tr><td class="item">Амортизация</td><td class="num">−300</td></tr>
+    <tr class="total"><td class="item">EBIT</td><td class="num">1 700</td></tr>
+    <tr><td class="item">Проценты</td><td class="num">−200</td></tr>
+    <tr class="total"><td class="item">Прибыль до налогообложения</td><td class="num">1 500</td></tr>
+    <tr><td class="item">Налог на прибыль</td><td class="num">−300</td></tr>
+    <tr class="total"><td class="item">Чистая прибыль</td><td class="num">1 200</td></tr>
+  </tbody>
+</table>
+
+<h2>2. Справочно: изменения оборотного капитала</h2>
+
+    <table>
+      <thead>
+        <tr><th>Статья</th><th class="num">2023</th><th class="num">2024</th>
+            <th class="num">Δ</th><th class="num">Влияние на CFO</th></tr>
+      </thead>
+      <tbody><tr><td class="item">Дебиторская задолженность</td><td class="num">1 000</td><td class="num">1 200</td><td class="num">200</td><td class="num">−200</td></tr><tr><td class="item">Запасы</td><td class="num">600</td><td class="num">750</td><td class="num">150</td><td class="num">−150</td></tr><tr><td class="item">Предоплаченные расходы</td><td class="num">200</td><td class="num">250</td><td class="num">50</td><td class="num">−50</td></tr><tr><td class="item">Кредиторская задолженность</td><td class="num">500</td><td class="num">650</td><td class="num">150</td><td class="num">150</td></tr><tr><td class="item">Начисленные обязательства</td><td class="num">300</td><td class="num">350</td><td class="num">50</td><td class="num">50</td></tr><tr><td class="item">Задолженность по налогам</td><td class="num">100</td><td class="num">120</td><td class="num">20</td><td class="num">20</td></tr></tbody>
+    </table>
+<div class="note">
+  Положительное «влияние на CFO» = источник денег (деньги остались у нас),
+  отрицательное = использование денег (деньги ушли). Знак зависит от типа статьи:
+  рост актива (ДЗ, запасы, предоплаты) — минус; рост обязательства (КЗ, начисления, налоги) — плюс.
+</div>
+
+<h2>3. Операционная деятельность — косвенный метод</h2>
+<p>Начинаем с чистой прибыли и корректируем её на неденежные статьи
+и изменения оборотного капитала. Это и есть суть косвенного метода.</p>
+
+    <table>
+      <thead>
+        <tr><th>Статья</th><th class="num">Сумма, тыс. ₽</th><th>Пояснение</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="item">Чистая прибыль</td><td class="num">1 200</td><td class="expl">Итог отчёта о прибылях и убытках. Начинаем с неё.</td></tr>
+<tr><td class="item">Амортизация</td><td class="num">300</td><td class="expl">Неденежный расход: начислена, но деньги не уплачены. Возвращаем обратно.</td></tr>
+<tr><td class="item">Изменение дебиторской задолженности</td><td class="num">−200</td><td class="expl">Рост ДЗ: выручка признана, а деньги от клиентов ещё не поступили. Вычитаем.</td></tr>
+<tr><td class="item">Изменение запасов</td><td class="num">−150</td><td class="expl">Рост запасов: деньги «заморожены» в товаре. Вычитаем.</td></tr>
+<tr><td class="item">Изменение предоплаченных расходов</td><td class="num">−50</td><td class="expl">Рост предоплат: заплатили вперёд, расхода в P&L ещё нет. Вычитаем.</td></tr>
+<tr><td class="item">Изменение кредиторской задолженности</td><td class="num">150</td><td class="expl">Рост КЗ: поставщикам ещё не заплатили — деньги остались у нас. Прибавляем.</td></tr>
+<tr><td class="item">Изменение начисленных обязательств</td><td class="num">50</td><td class="expl">Рост начислений (зарплаты и пр.): начислено, но не выплачено. Прибавляем.</td></tr>
+<tr><td class="item">Изменение задолженности по налогам</td><td class="num">20</td><td class="expl">Рост налоговой задолженности: налог начислен, но ещё не уплачен. Прибавляем.</td></tr>
+        <tr class="total">
+          <td class="item">Чистый денежный поток от операционной деятельности (CFO, косвенный)</td>
+          <td class="num">1 320</td>
+          <td class="expl">Сумма всех корректировок к чистой прибыли.</td>
+        </tr>
+      </tbody>
+    </table>
+
+<h2>4. Операционная деятельность — прямой метод</h2>
+<p>Показываем реальные валовые денежные потоки: сколько денег получили от клиентов
+и сколько заплатили по каждой статье. Расчёт восстановлен из P&amp;L и изменений
+оборотного капитала (см. допущения ниже).</p>
+
+    <table>
+      <thead>
+        <tr><th>Статья</th><th class="num">Сумма, тыс. ₽</th><th>Пояснение</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="item">Поступления от покупателей</td><td class="num">11 800</td><td class="expl">Выручка минус прирост ДЗ. Клиенты заплатили меньше, чем мы им отгрузили.</td></tr>
+<tr><td class="item">Платежи поставщикам</td><td class="num">−7 200</td><td class="expl">Себестоимость + прирост запасов − прирост КЗ. Закупки под производство минус неоплаченное.</td></tr>
+<tr><td class="item">Платежи персоналу</td><td class="num">−1 750</td><td class="expl">Расходы на зарплату − прирост начисленных обязательств. Начислено, но ещё не выплачено.</td></tr>
+<tr><td class="item">Аренда и предоплаченные расходы</td><td class="num">−650</td><td class="expl">Аренда + прирост предоплаченных расходов (оплатили вперёд).</td></tr>
+<tr><td class="item">Прочие операционные расходы</td><td class="num">−400</td><td class="expl">Оплата прочих операционных расходов.</td></tr>
+<tr><td class="item">Проценты уплаченные</td><td class="num">−200</td><td class="expl">Проценты по кредитам, уплаченные деньгами.</td></tr>
+<tr><td class="item">Налог на прибыль уплаченный</td><td class="num">−280</td><td class="expl">Налог на прибыль − прирост задолженности по налогам.</td></tr>
+        <tr class="total">
+          <td class="item">Чистый денежный поток от операционной деятельности (CFO, прямой)</td>
+          <td class="num">1 320</td>
+          <td class="expl">Сумма всех денежных поступлений и платежей по операционной деятельности.</td>
+        </tr>
+      </tbody>
+    </table>
+
+<h2>5. Инвестиционная деятельность (CFI)</h2>
+
+    <table>
+      <thead>
+        <tr><th>Статья</th><th class="num">Сумма, тыс. ₽</th><th>Пояснение</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="item">Приобретение основных средств (CapEx)</td><td class="num">−500</td><td class="expl">Покупка оборудования, техники, недвижимости.</td></tr>
+<tr><td class="item">Поступления от продажи основных средств</td><td class="num">0</td><td class="expl">Деньги от продажи активов.</td></tr>
+        <tr class="total">
+          <td class="item">Чистый денежный поток от инвестиционной деятельности (CFI)</td>
+          <td class="num">−500</td>
+          <td class="expl">Движение денег по долгосрочным активам.</td>
+        </tr>
+      </tbody>
+    </table>
+
+<h2>6. Финансовая деятельность (CFF)</h2>
+
+    <table>
+      <thead>
+        <tr><th>Статья</th><th class="num">Сумма, тыс. ₽</th><th>Пояснение</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="item">Получение кредитов</td><td class="num">300</td><td class="expl">Новые займы и кредиты.</td></tr>
+<tr><td class="item">Погашение кредитов</td><td class="num">−200</td><td class="expl">Возврат основной суммы долга.</td></tr>
+<tr><td class="item">Выплата дивидендов</td><td class="num">−370</td><td class="expl">Дивиденды акционерам.</td></tr>
+        <tr class="total">
+          <td class="item">Чистый денежный поток от финансовой деятельности (CFF)</td>
+          <td class="num">−270</td>
+          <td class="expl">Движение денег по капиталу и долгу.</td>
+        </tr>
+      </tbody>
+    </table>
+
+<h2>7. Сверка результатов</h2>
+<h3>7.1. Прямой vs косвенный метод</h3>
+<table>
+  <thead><tr><th>Проверка</th><th class="num">Сумма, тыс. ₽</th><th>Статус</th></tr></thead>
+  <tbody>
+    <tr><td class="item">CFO косвенный</td><td class="num">1 320</td><td></td></tr>
+    <tr><td class="item">CFO прямой</td><td class="num">1 320</td><td></td></tr>
+    <tr class="total"><td class="item">Расхождение</td>
+        <td class="num">0</td>
+        <td><span class="badge ok">✓ сходится</span></td></tr>
+  </tbody>
+</table>
+<p>Оба метода обязаны дать одинаковый CFO — это фундаментальная проверка корректности.</p>
+
+<h3>7.2. Чистое изменение денег vs баланс</h3>
+<table>
+  <thead><tr><th>Проверка</th><th class="num">Сумма, тыс. ₽</th><th>Статус</th></tr></thead>
+  <tbody>
+    <tr><td class="item">CFO + CFI + CFF</td><td class="num">550</td><td></td></tr>
+    <tr><td class="item">Остаток денег 2023</td><td class="num">800</td><td></td></tr>
+    <tr><td class="item">Остаток денег 2024</td><td class="num">1 350</td><td></td></tr>
+    <tr class="total"><td class="item">Изменение по балансу</td>
+        <td class="num">550</td>
+        <td><span class="badge ok">✓ сходится</span></td></tr>
+  </tbody>
+</table>
+
+<h2>8. Допущения и методика</h2>
+<div class="note">
+  <b>1.</b> Прямой метод восстановлен из P&amp;L и изменений оборотного капитала:
+  в реальной практике он строится по данным кассового учёта (выписки, платёжные поручения).
+  Для учебного примера без первичного кассового журнала это стандартный способ
+  получить прямой метод и показать, что он сходится с косвенным.<br><br>
+  <b>2.</b> Предоплаченные расходы отнесены к аренде/страхованию и оплачиваются деньгами:
+  <code>денежная аренда = аренда + Δпредоплаты</code>.<br><br>
+  <b>3.</b> Проценты и прочие операционные расходы считаются уплаченными деньгами
+  в том же периоде (нет соответствующих статей начислений в балансе).<br><br>
+  <b>4.</b> Налог на прибыль уплаченный = налог на прибыль − Δзадолженности по налогам.<br><br>
+  <b>5.</b> CapEx, продажи ОС, привлечение/погашение кредитов и дивиденды берутся
+  из <code>additional_info.csv</code> (в реальности — из первичных документов и учёта).
+</div>
+
+<footer>
+  Сгенерировано скриптом <code>cashflow_statement.py</code>.
+  Данные — демонстрационные. Отчёт можно открыть в браузере и распечатать (Ctrl+P).
+</footer>
+
+</body>
+</html>
